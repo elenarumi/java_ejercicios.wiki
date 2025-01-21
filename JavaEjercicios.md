@@ -2,5 +2,5 @@ En el repositorio java_ejercicios vamos a trabajar sobre las siguientes funcione
 -bucles;
 -vectores;
 -matrices;
-y otras estructuras esenciales para resolver muchos problemas de lógica.
+y otras estructuras esenciales.
 
